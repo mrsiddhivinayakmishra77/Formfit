@@ -1,0 +1,1 @@
+User-agent: *\nAllow: /\n\nSitemap: https://mrsiddhivinayakmishra77.github.io/Formfit/sitemap.xml\n
